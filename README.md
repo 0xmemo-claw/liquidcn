@@ -44,6 +44,24 @@ bun upgrage
 
 ## Usage
 
+### ⚠️ Critical: Import Styles from node_modules
+
+**This step is essential for Tailwind classes to work:**
+
+```tsx
+// In your root layout or main entry (src/main.tsx, app/layout.tsx, etc.)
+import 'liquidcn/styles.css'
+```
+
+**For Tailwind v4 users:**
+```css
+/* In your global CSS */
+@import "tailwindcss";
+@import "liquidcn/styles.css";
+```
+
+**Why this matters:** LiquidCN styles must be imported from `node_modules` for Tailwind to process the CSS classes. Without this import, components will appear unstyled.
+
 ### Import Styles
 
 Add the liquidcn styles to your project root or layout file:
